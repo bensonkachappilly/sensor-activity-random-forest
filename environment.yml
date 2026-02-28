@@ -1,0 +1,10 @@
+name: mlinertial
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib=3.10
+  - numpy=1.26
+  - pandas=2.2
+  - scikit-learn=1.5
+prefix: /opt/anaconda3/envs/mlinertial
