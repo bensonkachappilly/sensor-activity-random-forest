@@ -85,7 +85,7 @@ Model performance was evaluated using:
 - The top 2 features were g_av intensity and g_smv. These two features were used to map the decision boundaries for the testing data
 
 ### Confusion matrix
-![-](Results/confusion matrix.png)
+![-](Results/confusion%20matrix.png)
 
 ### Decision Boundary plot
 ![-](Results/decision_boundaries.png)
